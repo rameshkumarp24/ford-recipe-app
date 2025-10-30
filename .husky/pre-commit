@@ -1,0 +1,6 @@
+#!/bin/sh
+. "$(dirname "$0")/_/husky.sh"
+
+# Run linters on staged files
+cd backend && npm run lint
+cd ../frontend && npm run lint
